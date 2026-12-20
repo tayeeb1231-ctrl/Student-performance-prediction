@@ -1,40 +1,104 @@
 # Student Performance Prediction
 
-A beginner-friendly Machine Learning project that predicts a student's final marks using Linear Regression.
+A beginner-friendly Machine Learning project that predicts students' final marks using study hours, attendance and previous marks.
+
+The project uses Linear Regression and includes a Streamlit web interface for making predictions.
 
 ## Features
-- Data analysis using Pandas
-- Data visualization using Matplotlib
-- Linear Regression model using Scikit-learn
-- Model evaluation using MAE, MSE and R²
-- Interactive prediction for new student data
-- Actual vs Predicted visualization
 
-## Input Features
-- Study Hours
-- Attendance
-- Previous Marks
+- Predict student final marks.
+- Interactive Streamlit interface.
+- Model performance evaluation.
+- Study Hours vs Final Marks visualization.
+- Actual vs Predicted Marks visualization.
+- Dataset preview.
 
 ## Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Scikit-learn
+- Streamlit
+
+## Project Structure
+
+```text
+student_performance-prediction/
+│
+├── dataset/
+│   └── student_data.csv
+│
+├── app.py
+├── main.py
+├── visualization.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Move into the project directory:
+
+```bash
+cd student_performance-prediction
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```powershell
+venv\Scripts\activate
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Project
+
+Start the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+## Model Evaluation
+
+The model is evaluated using:
+
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- R² Score
 
 ## Dataset
-The project uses a small, manually created synthetic dataset for learning and demonstration purposes.
 
-## How to Run
+The dataset contains the following columns:
 
-1. Clone the repository.
-2. Install dependencies:
+| Column | Description |
+|---|---|
+| study_hour | Hours spent studying |
+| attendance | Student attendance percentage |
+| previous_marks | Previous examination marks |
+| final_marks | Final examination marks |
 
-   `pip install -r requirements.txt`
+## Author
 
-3. Run the project:
-
-   `python main.py`
-
-## Note
-This project is educational. Its small synthetic dataset is not suitable for making real-world academic predictions.
+Md Tayeeb
