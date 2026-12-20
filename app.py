@@ -81,7 +81,13 @@ if st.button("Predict Final Marks"):
         previous_marks
     )
 
-    st.success(f"Predicted Final Marks: {result}")
+    if result < 0 or result > 100:
+        st.warning(
+            "The predicted marks are outside the valid range (0–100). "
+            "Please check the student details."
+        )
+    else:
+        st.success(f"Predicted Final Marks: {result:.2f}")
 
 
 st.divider()
